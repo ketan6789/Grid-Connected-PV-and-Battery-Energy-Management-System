@@ -176,6 +176,12 @@ This ensures stable operation while maintaining the total system power within th
 
 ---
 
+# Detailed Project Report
+
+For complete system modeling, converter design, EMS logic, control implementation, and simulation analysis, please refer to the full project report included in this repository.
+
+---
+
 # Current Limitations
 
 - The grid synchronization subsystem requires further tuning for robust operation under abrupt transient conditions.
